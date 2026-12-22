@@ -1,0 +1,1528 @@
+{
+  "pack": "DIVINE GOLD",
+  "release": "2.0-catalog-expansion",
+  "new_icons": 304,
+  "note": "304 additional original themed icon artworks. App-to-icon launcher mappings are maintained separately and must match each installed app activity.",
+  "icons": [
+    {
+      "name": "WhatsApp",
+      "drawable": "ic_wa",
+      "file": "app/src/main/res/drawable-nodpi/ic_wa.png"
+    },
+    {
+      "name": "WhatsApp Business",
+      "drawable": "ic_wab",
+      "file": "app/src/main/res/drawable-nodpi/ic_wab.png"
+    },
+    {
+      "name": "Telegram",
+      "drawable": "ic_tg",
+      "file": "app/src/main/res/drawable-nodpi/ic_tg.png"
+    },
+    {
+      "name": "Telegram X",
+      "drawable": "ic_tgx",
+      "file": "app/src/main/res/drawable-nodpi/ic_tgx.png"
+    },
+    {
+      "name": "Signal",
+      "drawable": "ic_sig",
+      "file": "app/src/main/res/drawable-nodpi/ic_sig.png"
+    },
+    {
+      "name": "Discord",
+      "drawable": "ic_dc",
+      "file": "app/src/main/res/drawable-nodpi/ic_dc.png"
+    },
+    {
+      "name": "Messenger",
+      "drawable": "ic_ms",
+      "file": "app/src/main/res/drawable-nodpi/ic_ms.png"
+    },
+    {
+      "name": "Facebook",
+      "drawable": "ic_fb",
+      "file": "app/src/main/res/drawable-nodpi/ic_fb.png"
+    },
+    {
+      "name": "Facebook Lite",
+      "drawable": "ic_fbl",
+      "file": "app/src/main/res/drawable-nodpi/ic_fbl.png"
+    },
+    {
+      "name": "Instagram",
+      "drawable": "ic_ig",
+      "file": "app/src/main/res/drawable-nodpi/ic_ig.png"
+    },
+    {
+      "name": "Threads",
+      "drawable": "ic_th",
+      "file": "app/src/main/res/drawable-nodpi/ic_th.png"
+    },
+    {
+      "name": "TikTok",
+      "drawable": "ic_tt",
+      "file": "app/src/main/res/drawable-nodpi/ic_tt.png"
+    },
+    {
+      "name": "TikTok Studio",
+      "drawable": "ic_tts",
+      "file": "app/src/main/res/drawable-nodpi/ic_tts.png"
+    },
+    {
+      "name": "Snapchat",
+      "drawable": "ic_sc",
+      "file": "app/src/main/res/drawable-nodpi/ic_sc.png"
+    },
+    {
+      "name": "Pinterest",
+      "drawable": "ic_pin",
+      "file": "app/src/main/res/drawable-nodpi/ic_pin.png"
+    },
+    {
+      "name": "X",
+      "drawable": "ic_x",
+      "file": "app/src/main/res/drawable-nodpi/ic_x.png"
+    },
+    {
+      "name": "Reddit",
+      "drawable": "ic_rd",
+      "file": "app/src/main/res/drawable-nodpi/ic_rd.png"
+    },
+    {
+      "name": "Tumblr",
+      "drawable": "ic_tb",
+      "file": "app/src/main/res/drawable-nodpi/ic_tb.png"
+    },
+    {
+      "name": "LinkedIn",
+      "drawable": "ic_in",
+      "file": "app/src/main/res/drawable-nodpi/ic_in.png"
+    },
+    {
+      "name": "Skype",
+      "drawable": "ic_sk",
+      "file": "app/src/main/res/drawable-nodpi/ic_sk.png"
+    },
+    {
+      "name": "Zoom",
+      "drawable": "ic_zm",
+      "file": "app/src/main/res/drawable-nodpi/ic_zm.png"
+    },
+    {
+      "name": "Microsoft Teams",
+      "drawable": "ic_mt",
+      "file": "app/src/main/res/drawable-nodpi/ic_mt.png"
+    },
+    {
+      "name": "Slack",
+      "drawable": "ic_sl",
+      "file": "app/src/main/res/drawable-nodpi/ic_sl.png"
+    },
+    {
+      "name": "WeChat",
+      "drawable": "ic_wc",
+      "file": "app/src/main/res/drawable-nodpi/ic_wc.png"
+    },
+    {
+      "name": "LINE",
+      "drawable": "ic_ln",
+      "file": "app/src/main/res/drawable-nodpi/ic_ln.png"
+    },
+    {
+      "name": "Viber",
+      "drawable": "ic_vb",
+      "file": "app/src/main/res/drawable-nodpi/ic_vb.png"
+    },
+    {
+      "name": "KakaoTalk",
+      "drawable": "ic_kt",
+      "file": "app/src/main/res/drawable-nodpi/ic_kt.png"
+    },
+    {
+      "name": "Zalo",
+      "drawable": "ic_zl",
+      "file": "app/src/main/res/drawable-nodpi/ic_zl.png"
+    },
+    {
+      "name": "imo",
+      "drawable": "ic_im",
+      "file": "app/src/main/res/drawable-nodpi/ic_im.png"
+    },
+    {
+      "name": "Google Chat",
+      "drawable": "ic_gc",
+      "file": "app/src/main/res/drawable-nodpi/ic_gc.png"
+    },
+    {
+      "name": "Gmail",
+      "drawable": "ic_gm",
+      "file": "app/src/main/res/drawable-nodpi/ic_gm.png"
+    },
+    {
+      "name": "Google",
+      "drawable": "ic_gg",
+      "file": "app/src/main/res/drawable-nodpi/ic_gg.png"
+    },
+    {
+      "name": "Google Maps",
+      "drawable": "ic_mp",
+      "file": "app/src/main/res/drawable-nodpi/ic_mp.png"
+    },
+    {
+      "name": "Google Photos",
+      "drawable": "ic_ph",
+      "file": "app/src/main/res/drawable-nodpi/ic_ph.png"
+    },
+    {
+      "name": "Google Drive",
+      "drawable": "ic_gd",
+      "file": "app/src/main/res/drawable-nodpi/ic_gd.png"
+    },
+    {
+      "name": "Google One",
+      "drawable": "ic_go",
+      "file": "app/src/main/res/drawable-nodpi/ic_go.png"
+    },
+    {
+      "name": "Google Calendar",
+      "drawable": "ic_ca",
+      "file": "app/src/main/res/drawable-nodpi/ic_ca.png"
+    },
+    {
+      "name": "Google Keep",
+      "drawable": "ic_kp",
+      "file": "app/src/main/res/drawable-nodpi/ic_kp.png"
+    },
+    {
+      "name": "Google Meet",
+      "drawable": "ic_me",
+      "file": "app/src/main/res/drawable-nodpi/ic_me.png"
+    },
+    {
+      "name": "YouTube",
+      "drawable": "ic_yt",
+      "file": "app/src/main/res/drawable-nodpi/ic_yt.png"
+    },
+    {
+      "name": "YouTube Music",
+      "drawable": "ic_ym",
+      "file": "app/src/main/res/drawable-nodpi/ic_ym.png"
+    },
+    {
+      "name": "YouTube Studio",
+      "drawable": "ic_ys",
+      "file": "app/src/main/res/drawable-nodpi/ic_ys.png"
+    },
+    {
+      "name": "Chrome",
+      "drawable": "ic_ch",
+      "file": "app/src/main/res/drawable-nodpi/ic_ch.png"
+    },
+    {
+      "name": "Google TV",
+      "drawable": "ic_gtv",
+      "file": "app/src/main/res/drawable-nodpi/ic_gtv.png"
+    },
+    {
+      "name": "Google Wallet",
+      "drawable": "ic_gw",
+      "file": "app/src/main/res/drawable-nodpi/ic_gw.png"
+    },
+    {
+      "name": "Google Home",
+      "drawable": "ic_gh",
+      "file": "app/src/main/res/drawable-nodpi/ic_gh.png"
+    },
+    {
+      "name": "Google Files",
+      "drawable": "ic_gf",
+      "file": "app/src/main/res/drawable-nodpi/ic_gf.png"
+    },
+    {
+      "name": "Google Translate",
+      "drawable": "ic_tr",
+      "file": "app/src/main/res/drawable-nodpi/ic_tr.png"
+    },
+    {
+      "name": "Google Lens",
+      "drawable": "ic_gl",
+      "file": "app/src/main/res/drawable-nodpi/ic_gl.png"
+    },
+    {
+      "name": "Google News",
+      "drawable": "ic_gn",
+      "file": "app/src/main/res/drawable-nodpi/ic_gn.png"
+    },
+    {
+      "name": "Play Store",
+      "drawable": "ic_ps",
+      "file": "app/src/main/res/drawable-nodpi/ic_ps.png"
+    },
+    {
+      "name": "Play Games",
+      "drawable": "ic_pg",
+      "file": "app/src/main/res/drawable-nodpi/ic_pg.png"
+    },
+    {
+      "name": "Android Auto",
+      "drawable": "ic_aa",
+      "file": "app/src/main/res/drawable-nodpi/ic_aa.png"
+    },
+    {
+      "name": "Find My Device",
+      "drawable": "ic_fmd",
+      "file": "app/src/main/res/drawable-nodpi/ic_fmd.png"
+    },
+    {
+      "name": "Clock",
+      "drawable": "ic_clk",
+      "file": "app/src/main/res/drawable-nodpi/ic_clk.png"
+    },
+    {
+      "name": "Calculator",
+      "drawable": "ic_calc",
+      "file": "app/src/main/res/drawable-nodpi/ic_calc.png"
+    },
+    {
+      "name": "Contacts",
+      "drawable": "ic_ct",
+      "file": "app/src/main/res/drawable-nodpi/ic_ct.png"
+    },
+    {
+      "name": "Phone",
+      "drawable": "ic_phn",
+      "file": "app/src/main/res/drawable-nodpi/ic_phn.png"
+    },
+    {
+      "name": "Messages",
+      "drawable": "ic_msg",
+      "file": "app/src/main/res/drawable-nodpi/ic_msg.png"
+    },
+    {
+      "name": "Settings",
+      "drawable": "ic_set",
+      "file": "app/src/main/res/drawable-nodpi/ic_set.png"
+    },
+    {
+      "name": "Files",
+      "drawable": "ic_fil",
+      "file": "app/src/main/res/drawable-nodpi/ic_fil.png"
+    },
+    {
+      "name": "Microsoft 365",
+      "drawable": "ic_m365",
+      "file": "app/src/main/res/drawable-nodpi/ic_m365.png"
+    },
+    {
+      "name": "Word",
+      "drawable": "ic_wd",
+      "file": "app/src/main/res/drawable-nodpi/ic_wd.png"
+    },
+    {
+      "name": "Excel",
+      "drawable": "ic_xl",
+      "file": "app/src/main/res/drawable-nodpi/ic_xl.png"
+    },
+    {
+      "name": "PowerPoint",
+      "drawable": "ic_ppt",
+      "file": "app/src/main/res/drawable-nodpi/ic_ppt.png"
+    },
+    {
+      "name": "Outlook",
+      "drawable": "ic_out",
+      "file": "app/src/main/res/drawable-nodpi/ic_out.png"
+    },
+    {
+      "name": "OneDrive",
+      "drawable": "ic_od",
+      "file": "app/src/main/res/drawable-nodpi/ic_od.png"
+    },
+    {
+      "name": "OneNote",
+      "drawable": "ic_on",
+      "file": "app/src/main/res/drawable-nodpi/ic_on.png"
+    },
+    {
+      "name": "OneNote Feed",
+      "drawable": "ic_onf",
+      "file": "app/src/main/res/drawable-nodpi/ic_onf.png"
+    },
+    {
+      "name": "Copilot",
+      "drawable": "ic_cop",
+      "file": "app/src/main/res/drawable-nodpi/ic_cop.png"
+    },
+    {
+      "name": "Microsoft Edge",
+      "drawable": "ic_edge",
+      "file": "app/src/main/res/drawable-nodpi/ic_edge.png"
+    },
+    {
+      "name": "Microsoft Authenticator",
+      "drawable": "ic_ma",
+      "file": "app/src/main/res/drawable-nodpi/ic_ma.png"
+    },
+    {
+      "name": "To Do",
+      "drawable": "ic_todo",
+      "file": "app/src/main/res/drawable-nodpi/ic_todo.png"
+    },
+    {
+      "name": "Planner",
+      "drawable": "ic_pln",
+      "file": "app/src/main/res/drawable-nodpi/ic_pln.png"
+    },
+    {
+      "name": "Notion",
+      "drawable": "ic_not",
+      "file": "app/src/main/res/drawable-nodpi/ic_not.png"
+    },
+    {
+      "name": "Evernote",
+      "drawable": "ic_ev",
+      "file": "app/src/main/res/drawable-nodpi/ic_ev.png"
+    },
+    {
+      "name": "Todoist",
+      "drawable": "ic_td",
+      "file": "app/src/main/res/drawable-nodpi/ic_td.png"
+    },
+    {
+      "name": "Trello",
+      "drawable": "ic_trl",
+      "file": "app/src/main/res/drawable-nodpi/ic_trl.png"
+    },
+    {
+      "name": "Asana",
+      "drawable": "ic_asn",
+      "file": "app/src/main/res/drawable-nodpi/ic_asn.png"
+    },
+    {
+      "name": "ClickUp",
+      "drawable": "ic_cu",
+      "file": "app/src/main/res/drawable-nodpi/ic_cu.png"
+    },
+    {
+      "name": "Obsidian",
+      "drawable": "ic_obs",
+      "file": "app/src/main/res/drawable-nodpi/ic_obs.png"
+    },
+    {
+      "name": "Dropbox",
+      "drawable": "ic_db",
+      "file": "app/src/main/res/drawable-nodpi/ic_db.png"
+    },
+    {
+      "name": "Box",
+      "drawable": "ic_box",
+      "file": "app/src/main/res/drawable-nodpi/ic_box.png"
+    },
+    {
+      "name": "Adobe Acrobat",
+      "drawable": "ic_pdf",
+      "file": "app/src/main/res/drawable-nodpi/ic_pdf.png"
+    },
+    {
+      "name": "Adobe Scan",
+      "drawable": "ic_scan",
+      "file": "app/src/main/res/drawable-nodpi/ic_scan.png"
+    },
+    {
+      "name": "Canva",
+      "drawable": "ic_can",
+      "file": "app/src/main/res/drawable-nodpi/ic_can.png"
+    },
+    {
+      "name": "WPS Office",
+      "drawable": "ic_wps",
+      "file": "app/src/main/res/drawable-nodpi/ic_wps.png"
+    },
+    {
+      "name": "CamScanner",
+      "drawable": "ic_cs",
+      "file": "app/src/main/res/drawable-nodpi/ic_cs.png"
+    },
+    {
+      "name": "iLovePDF",
+      "drawable": "ic_ilp",
+      "file": "app/src/main/res/drawable-nodpi/ic_ilp.png"
+    },
+    {
+      "name": "ChatGPT",
+      "drawable": "ic_ai",
+      "file": "app/src/main/res/drawable-nodpi/ic_ai.png"
+    },
+    {
+      "name": "Gemini",
+      "drawable": "ic_gem",
+      "file": "app/src/main/res/drawable-nodpi/ic_gem.png"
+    },
+    {
+      "name": "Perplexity",
+      "drawable": "ic_per",
+      "file": "app/src/main/res/drawable-nodpi/ic_per.png"
+    },
+    {
+      "name": "Spotify",
+      "drawable": "ic_sp",
+      "file": "app/src/main/res/drawable-nodpi/ic_sp.png"
+    },
+    {
+      "name": "YouTube Music Player",
+      "drawable": "ic_ymp",
+      "file": "app/src/main/res/drawable-nodpi/ic_ymp.png"
+    },
+    {
+      "name": "Apple Music",
+      "drawable": "ic_am",
+      "file": "app/src/main/res/drawable-nodpi/ic_am.png"
+    },
+    {
+      "name": "SoundCloud",
+      "drawable": "ic_scd",
+      "file": "app/src/main/res/drawable-nodpi/ic_scd.png"
+    },
+    {
+      "name": "Deezer",
+      "drawable": "ic_dz",
+      "file": "app/src/main/res/drawable-nodpi/ic_dz.png"
+    },
+    {
+      "name": "TIDAL",
+      "drawable": "ic_tdl",
+      "file": "app/src/main/res/drawable-nodpi/ic_tdl.png"
+    },
+    {
+      "name": "Amazon Music",
+      "drawable": "ic_azm",
+      "file": "app/src/main/res/drawable-nodpi/ic_azm.png"
+    },
+    {
+      "name": "Shazam",
+      "drawable": "ic_shz",
+      "file": "app/src/main/res/drawable-nodpi/ic_shz.png"
+    },
+    {
+      "name": "Audible",
+      "drawable": "ic_aud",
+      "file": "app/src/main/res/drawable-nodpi/ic_aud.png"
+    },
+    {
+      "name": "Netflix",
+      "drawable": "ic_nfx",
+      "file": "app/src/main/res/drawable-nodpi/ic_nfx.png"
+    },
+    {
+      "name": "Disney Plus",
+      "drawable": "ic_dplus",
+      "file": "app/src/main/res/drawable-nodpi/ic_dplus.png"
+    },
+    {
+      "name": "Prime Video",
+      "drawable": "ic_pv",
+      "file": "app/src/main/res/drawable-nodpi/ic_pv.png"
+    },
+    {
+      "name": "Max",
+      "drawable": "ic_max",
+      "file": "app/src/main/res/drawable-nodpi/ic_max.png"
+    },
+    {
+      "name": "Crunchyroll",
+      "drawable": "ic_cr",
+      "file": "app/src/main/res/drawable-nodpi/ic_cr.png"
+    },
+    {
+      "name": "Twitch",
+      "drawable": "ic_tw",
+      "file": "app/src/main/res/drawable-nodpi/ic_tw.png"
+    },
+    {
+      "name": "Pluto TV",
+      "drawable": "ic_ptv",
+      "file": "app/src/main/res/drawable-nodpi/ic_ptv.png"
+    },
+    {
+      "name": "VLC",
+      "drawable": "ic_vlc",
+      "file": "app/src/main/res/drawable-nodpi/ic_vlc.png"
+    },
+    {
+      "name": "MX Player",
+      "drawable": "ic_mxp",
+      "file": "app/src/main/res/drawable-nodpi/ic_mxp.png"
+    },
+    {
+      "name": "Plex",
+      "drawable": "ic_plex",
+      "file": "app/src/main/res/drawable-nodpi/ic_plex.png"
+    },
+    {
+      "name": "Kodi",
+      "drawable": "ic_kodi",
+      "file": "app/src/main/res/drawable-nodpi/ic_kodi.png"
+    },
+    {
+      "name": "CapCut",
+      "drawable": "ic_cc",
+      "file": "app/src/main/res/drawable-nodpi/ic_cc.png"
+    },
+    {
+      "name": "InShot",
+      "drawable": "ic_ish",
+      "file": "app/src/main/res/drawable-nodpi/ic_ish.png"
+    },
+    {
+      "name": "VN Video Editor",
+      "drawable": "ic_vn",
+      "file": "app/src/main/res/drawable-nodpi/ic_vn.png"
+    },
+    {
+      "name": "KineMaster",
+      "drawable": "ic_km",
+      "file": "app/src/main/res/drawable-nodpi/ic_km.png"
+    },
+    {
+      "name": "Alight Motion",
+      "drawable": "ic_al",
+      "file": "app/src/main/res/drawable-nodpi/ic_al.png"
+    },
+    {
+      "name": "Lightroom",
+      "drawable": "ic_lr",
+      "file": "app/src/main/res/drawable-nodpi/ic_lr.png"
+    },
+    {
+      "name": "Photoshop Express",
+      "drawable": "ic_psx",
+      "file": "app/src/main/res/drawable-nodpi/ic_psx.png"
+    },
+    {
+      "name": "Snapseed",
+      "drawable": "ic_ss",
+      "file": "app/src/main/res/drawable-nodpi/ic_ss.png"
+    },
+    {
+      "name": "Picsart",
+      "drawable": "ic_pa",
+      "file": "app/src/main/res/drawable-nodpi/ic_pa.png"
+    },
+    {
+      "name": "Remini",
+      "drawable": "ic_rem",
+      "file": "app/src/main/res/drawable-nodpi/ic_rem.png"
+    },
+    {
+      "name": "Gallery",
+      "drawable": "ic_gal",
+      "file": "app/src/main/res/drawable-nodpi/ic_gal.png"
+    },
+    {
+      "name": "Camera",
+      "drawable": "ic_cam",
+      "file": "app/src/main/res/drawable-nodpi/ic_cam.png"
+    },
+    {
+      "name": "Open Camera",
+      "drawable": "ic_oc",
+      "file": "app/src/main/res/drawable-nodpi/ic_oc.png"
+    },
+    {
+      "name": "GCam",
+      "drawable": "ic_gcam",
+      "file": "app/src/main/res/drawable-nodpi/ic_gcam.png"
+    },
+    {
+      "name": "Pinterest Shuffles",
+      "drawable": "ic_psh",
+      "file": "app/src/main/res/drawable-nodpi/ic_psh.png"
+    },
+    {
+      "name": "Amazon Shopping",
+      "drawable": "ic_az",
+      "file": "app/src/main/res/drawable-nodpi/ic_az.png"
+    },
+    {
+      "name": "Mercado Libre",
+      "drawable": "ic_ml",
+      "file": "app/src/main/res/drawable-nodpi/ic_ml.png"
+    },
+    {
+      "name": "AliExpress",
+      "drawable": "ic_ae",
+      "file": "app/src/main/res/drawable-nodpi/ic_ae.png"
+    },
+    {
+      "name": "Temu",
+      "drawable": "ic_tem",
+      "file": "app/src/main/res/drawable-nodpi/ic_tem.png"
+    },
+    {
+      "name": "SHEIN",
+      "drawable": "ic_she",
+      "file": "app/src/main/res/drawable-nodpi/ic_she.png"
+    },
+    {
+      "name": "eBay",
+      "drawable": "ic_eb",
+      "file": "app/src/main/res/drawable-nodpi/ic_eb.png"
+    },
+    {
+      "name": "Walmart",
+      "drawable": "ic_wm",
+      "file": "app/src/main/res/drawable-nodpi/ic_wm.png"
+    },
+    {
+      "name": "Walmart Mexico",
+      "drawable": "ic_wmm",
+      "file": "app/src/main/res/drawable-nodpi/ic_wmm.png"
+    },
+    {
+      "name": "Coppel",
+      "drawable": "ic_copl",
+      "file": "app/src/main/res/drawable-nodpi/ic_copl.png"
+    },
+    {
+      "name": "Liverpool",
+      "drawable": "ic_liv",
+      "file": "app/src/main/res/drawable-nodpi/ic_liv.png"
+    },
+    {
+      "name": "Etsy",
+      "drawable": "ic_etsy",
+      "file": "app/src/main/res/drawable-nodpi/ic_etsy.png"
+    },
+    {
+      "name": "Shopify",
+      "drawable": "ic_shop",
+      "file": "app/src/main/res/drawable-nodpi/ic_shop.png"
+    },
+    {
+      "name": "PayPal",
+      "drawable": "ic_pp",
+      "file": "app/src/main/res/drawable-nodpi/ic_pp.png"
+    },
+    {
+      "name": "Mercado Pago",
+      "drawable": "ic_mpg",
+      "file": "app/src/main/res/drawable-nodpi/ic_mpg.png"
+    },
+    {
+      "name": "DiDi Shop",
+      "drawable": "ic_dds",
+      "file": "app/src/main/res/drawable-nodpi/ic_dds.png"
+    },
+    {
+      "name": "Rappi",
+      "drawable": "ic_rap",
+      "file": "app/src/main/res/drawable-nodpi/ic_rap.png"
+    },
+    {
+      "name": "Uber Eats",
+      "drawable": "ic_ue",
+      "file": "app/src/main/res/drawable-nodpi/ic_ue.png"
+    },
+    {
+      "name": "DiDi Food",
+      "drawable": "ic_df",
+      "file": "app/src/main/res/drawable-nodpi/ic_df.png"
+    },
+    {
+      "name": "DoorDash",
+      "drawable": "ic_dd",
+      "file": "app/src/main/res/drawable-nodpi/ic_dd.png"
+    },
+    {
+      "name": "Uber",
+      "drawable": "ic_ub",
+      "file": "app/src/main/res/drawable-nodpi/ic_ub.png"
+    },
+    {
+      "name": "DiDi",
+      "drawable": "ic_di",
+      "file": "app/src/main/res/drawable-nodpi/ic_di.png"
+    },
+    {
+      "name": "inDrive",
+      "drawable": "ic_ind",
+      "file": "app/src/main/res/drawable-nodpi/ic_ind.png"
+    },
+    {
+      "name": "Amazon Flex",
+      "drawable": "ic_af",
+      "file": "app/src/main/res/drawable-nodpi/ic_af.png"
+    },
+    {
+      "name": "J&T Express",
+      "drawable": "ic_jt",
+      "file": "app/src/main/res/drawable-nodpi/ic_jt.png"
+    },
+    {
+      "name": "FedEx",
+      "drawable": "ic_fdx",
+      "file": "app/src/main/res/drawable-nodpi/ic_fdx.png"
+    },
+    {
+      "name": "DHL",
+      "drawable": "ic_dhl",
+      "file": "app/src/main/res/drawable-nodpi/ic_dhl.png"
+    },
+    {
+      "name": "Estafeta",
+      "drawable": "ic_est",
+      "file": "app/src/main/res/drawable-nodpi/ic_est.png"
+    },
+    {
+      "name": "99 Minutos",
+      "drawable": "ic_99m",
+      "file": "app/src/main/res/drawable-nodpi/ic_99m.png"
+    },
+    {
+      "name": "AliExpress Choice",
+      "drawable": "ic_aec",
+      "file": "app/src/main/res/drawable-nodpi/ic_aec.png"
+    },
+    {
+      "name": "BBVA",
+      "drawable": "ic_bbva",
+      "file": "app/src/main/res/drawable-nodpi/ic_bbva.png"
+    },
+    {
+      "name": "Santander",
+      "drawable": "ic_san",
+      "file": "app/src/main/res/drawable-nodpi/ic_san.png"
+    },
+    {
+      "name": "Banorte",
+      "drawable": "ic_ban",
+      "file": "app/src/main/res/drawable-nodpi/ic_ban.png"
+    },
+    {
+      "name": "HSBC",
+      "drawable": "ic_hsbc",
+      "file": "app/src/main/res/drawable-nodpi/ic_hsbc.png"
+    },
+    {
+      "name": "Citibanamex",
+      "drawable": "ic_citi",
+      "file": "app/src/main/res/drawable-nodpi/ic_citi.png"
+    },
+    {
+      "name": "Banco Azteca",
+      "drawable": "ic_bza",
+      "file": "app/src/main/res/drawable-nodpi/ic_bza.png"
+    },
+    {
+      "name": "Nu",
+      "drawable": "ic_nu",
+      "file": "app/src/main/res/drawable-nodpi/ic_nu.png"
+    },
+    {
+      "name": "Klar",
+      "drawable": "ic_kl",
+      "file": "app/src/main/res/drawable-nodpi/ic_kl.png"
+    },
+    {
+      "name": "Stori",
+      "drawable": "ic_sto",
+      "file": "app/src/main/res/drawable-nodpi/ic_sto.png"
+    },
+    {
+      "name": "Spin by OXXO",
+      "drawable": "ic_spin",
+      "file": "app/src/main/res/drawable-nodpi/ic_spin.png"
+    },
+    {
+      "name": "Hey Banco",
+      "drawable": "ic_hey",
+      "file": "app/src/main/res/drawable-nodpi/ic_hey.png"
+    },
+    {
+      "name": "Bancoppel",
+      "drawable": "ic_bcp",
+      "file": "app/src/main/res/drawable-nodpi/ic_bcp.png"
+    },
+    {
+      "name": "Inbursa",
+      "drawable": "ic_inb",
+      "file": "app/src/main/res/drawable-nodpi/ic_inb.png"
+    },
+    {
+      "name": "Scotiabank",
+      "drawable": "ic_sco",
+      "file": "app/src/main/res/drawable-nodpi/ic_sco.png"
+    },
+    {
+      "name": "American Express",
+      "drawable": "ic_amex",
+      "file": "app/src/main/res/drawable-nodpi/ic_amex.png"
+    },
+    {
+      "name": "Visa",
+      "drawable": "ic_visa",
+      "file": "app/src/main/res/drawable-nodpi/ic_visa.png"
+    },
+    {
+      "name": "Mastercard",
+      "drawable": "ic_mc",
+      "file": "app/src/main/res/drawable-nodpi/ic_mc.png"
+    },
+    {
+      "name": "Wise",
+      "drawable": "ic_wise",
+      "file": "app/src/main/res/drawable-nodpi/ic_wise.png"
+    },
+    {
+      "name": "Payoneer",
+      "drawable": "ic_payo",
+      "file": "app/src/main/res/drawable-nodpi/ic_payo.png"
+    },
+    {
+      "name": "Binance",
+      "drawable": "ic_bin",
+      "file": "app/src/main/res/drawable-nodpi/ic_bin.png"
+    },
+    {
+      "name": "Coinbase",
+      "drawable": "ic_coin",
+      "file": "app/src/main/res/drawable-nodpi/ic_coin.png"
+    },
+    {
+      "name": "Bitso",
+      "drawable": "ic_bit",
+      "file": "app/src/main/res/drawable-nodpi/ic_bit.png"
+    },
+    {
+      "name": "TradingView",
+      "drawable": "ic_tv",
+      "file": "app/src/main/res/drawable-nodpi/ic_tv.png"
+    },
+    {
+      "name": "GBM",
+      "drawable": "ic_gbm",
+      "file": "app/src/main/res/drawable-nodpi/ic_gbm.png"
+    },
+    {
+      "name": "Fintual",
+      "drawable": "ic_fin",
+      "file": "app/src/main/res/drawable-nodpi/ic_fin.png"
+    },
+    {
+      "name": "Waze",
+      "drawable": "ic_wz",
+      "file": "app/src/main/res/drawable-nodpi/ic_wz.png"
+    },
+    {
+      "name": "Google Earth",
+      "drawable": "ic_earth",
+      "file": "app/src/main/res/drawable-nodpi/ic_earth.png"
+    },
+    {
+      "name": "Uber Driver",
+      "drawable": "ic_ud",
+      "file": "app/src/main/res/drawable-nodpi/ic_ud.png"
+    },
+    {
+      "name": "DiDi Conductor",
+      "drawable": "ic_dic",
+      "file": "app/src/main/res/drawable-nodpi/ic_dic.png"
+    },
+    {
+      "name": "BlaBlaCar",
+      "drawable": "ic_blc",
+      "file": "app/src/main/res/drawable-nodpi/ic_blc.png"
+    },
+    {
+      "name": "Booking",
+      "drawable": "ic_book",
+      "file": "app/src/main/res/drawable-nodpi/ic_book.png"
+    },
+    {
+      "name": "Airbnb",
+      "drawable": "ic_air",
+      "file": "app/src/main/res/drawable-nodpi/ic_air.png"
+    },
+    {
+      "name": "Expedia",
+      "drawable": "ic_exp",
+      "file": "app/src/main/res/drawable-nodpi/ic_exp.png"
+    },
+    {
+      "name": "Tripadvisor",
+      "drawable": "ic_trip",
+      "file": "app/src/main/res/drawable-nodpi/ic_trip.png"
+    },
+    {
+      "name": "Skyscanner",
+      "drawable": "ic_sky",
+      "file": "app/src/main/res/drawable-nodpi/ic_sky.png"
+    },
+    {
+      "name": "Google Flights",
+      "drawable": "ic_gfli",
+      "file": "app/src/main/res/drawable-nodpi/ic_gfli.png"
+    },
+    {
+      "name": "Maps.me",
+      "drawable": "ic_mapsme",
+      "file": "app/src/main/res/drawable-nodpi/ic_mapsme.png"
+    },
+    {
+      "name": "Moovit",
+      "drawable": "ic_moov",
+      "file": "app/src/main/res/drawable-nodpi/ic_moov.png"
+    },
+    {
+      "name": "Citymapper",
+      "drawable": "ic_city",
+      "file": "app/src/main/res/drawable-nodpi/ic_city.png"
+    },
+    {
+      "name": "Rome2Rio",
+      "drawable": "ic_r2r",
+      "file": "app/src/main/res/drawable-nodpi/ic_r2r.png"
+    },
+    {
+      "name": "FlightRadar24",
+      "drawable": "ic_fr24",
+      "file": "app/src/main/res/drawable-nodpi/ic_fr24.png"
+    },
+    {
+      "name": "Uber Transit",
+      "drawable": "ic_ut",
+      "file": "app/src/main/res/drawable-nodpi/ic_ut.png"
+    },
+    {
+      "name": "Shell",
+      "drawable": "ic_shell",
+      "file": "app/src/main/res/drawable-nodpi/ic_shell.png"
+    },
+    {
+      "name": "Pemex",
+      "drawable": "ic_pem",
+      "file": "app/src/main/res/drawable-nodpi/ic_pem.png"
+    },
+    {
+      "name": "GasBuddy",
+      "drawable": "ic_gas",
+      "file": "app/src/main/res/drawable-nodpi/ic_gas.png"
+    },
+    {
+      "name": "Weather",
+      "drawable": "ic_wea",
+      "file": "app/src/main/res/drawable-nodpi/ic_wea.png"
+    },
+    {
+      "name": "AccuWeather",
+      "drawable": "ic_acc",
+      "file": "app/src/main/res/drawable-nodpi/ic_acc.png"
+    },
+    {
+      "name": "Windy",
+      "drawable": "ic_wind",
+      "file": "app/src/main/res/drawable-nodpi/ic_wind.png"
+    },
+    {
+      "name": "Samsung Health",
+      "drawable": "ic_sh",
+      "file": "app/src/main/res/drawable-nodpi/ic_sh.png"
+    },
+    {
+      "name": "Google Fit",
+      "drawable": "ic_fit",
+      "file": "app/src/main/res/drawable-nodpi/ic_fit.png"
+    },
+    {
+      "name": "Fitbit",
+      "drawable": "ic_fbfit",
+      "file": "app/src/main/res/drawable-nodpi/ic_fbfit.png"
+    },
+    {
+      "name": "Strava",
+      "drawable": "ic_str",
+      "file": "app/src/main/res/drawable-nodpi/ic_str.png"
+    },
+    {
+      "name": "Nike Run Club",
+      "drawable": "ic_nrc",
+      "file": "app/src/main/res/drawable-nodpi/ic_nrc.png"
+    },
+    {
+      "name": "Duolingo",
+      "drawable": "ic_duo",
+      "file": "app/src/main/res/drawable-nodpi/ic_duo.png"
+    },
+    {
+      "name": "Khan Academy",
+      "drawable": "ic_khan",
+      "file": "app/src/main/res/drawable-nodpi/ic_khan.png"
+    },
+    {
+      "name": "Coursera",
+      "drawable": "ic_cour",
+      "file": "app/src/main/res/drawable-nodpi/ic_cour.png"
+    },
+    {
+      "name": "Udemy",
+      "drawable": "ic_udm",
+      "file": "app/src/main/res/drawable-nodpi/ic_udm.png"
+    },
+    {
+      "name": "edX",
+      "drawable": "ic_edx",
+      "file": "app/src/main/res/drawable-nodpi/ic_edx.png"
+    },
+    {
+      "name": "Moodle",
+      "drawable": "ic_moo",
+      "file": "app/src/main/res/drawable-nodpi/ic_moo.png"
+    },
+    {
+      "name": "Photomath",
+      "drawable": "ic_pm",
+      "file": "app/src/main/res/drawable-nodpi/ic_pm.png"
+    },
+    {
+      "name": "Google Classroom",
+      "drawable": "ic_class",
+      "file": "app/src/main/res/drawable-nodpi/ic_class.png"
+    },
+    {
+      "name": "Quizlet",
+      "drawable": "ic_quiz",
+      "file": "app/src/main/res/drawable-nodpi/ic_quiz.png"
+    },
+    {
+      "name": "DeepL",
+      "drawable": "ic_deep",
+      "file": "app/src/main/res/drawable-nodpi/ic_deep.png"
+    },
+    {
+      "name": "Dictionary",
+      "drawable": "ic_dict",
+      "file": "app/src/main/res/drawable-nodpi/ic_dict.png"
+    },
+    {
+      "name": "Kindle",
+      "drawable": "ic_kind",
+      "file": "app/src/main/res/drawable-nodpi/ic_kind.png"
+    },
+    {
+      "name": "Google Play Books",
+      "drawable": "ic_gpb",
+      "file": "app/src/main/res/drawable-nodpi/ic_gpb.png"
+    },
+    {
+      "name": "Wattpad",
+      "drawable": "ic_wat",
+      "file": "app/src/main/res/drawable-nodpi/ic_wat.png"
+    },
+    {
+      "name": "Webtoon",
+      "drawable": "ic_web",
+      "file": "app/src/main/res/drawable-nodpi/ic_web.png"
+    },
+    {
+      "name": "Crunchyroll Manga",
+      "drawable": "ic_crm",
+      "file": "app/src/main/res/drawable-nodpi/ic_crm.png"
+    },
+    {
+      "name": "PlayStation App",
+      "drawable": "ic_psa",
+      "file": "app/src/main/res/drawable-nodpi/ic_psa.png"
+    },
+    {
+      "name": "Xbox",
+      "drawable": "ic_xbox",
+      "file": "app/src/main/res/drawable-nodpi/ic_xbox.png"
+    },
+    {
+      "name": "Steam",
+      "drawable": "ic_steam",
+      "file": "app/src/main/res/drawable-nodpi/ic_steam.png"
+    },
+    {
+      "name": "Epic Games",
+      "drawable": "ic_epic",
+      "file": "app/src/main/res/drawable-nodpi/ic_epic.png"
+    },
+    {
+      "name": "Roblox",
+      "drawable": "ic_rob",
+      "file": "app/src/main/res/drawable-nodpi/ic_rob.png"
+    },
+    {
+      "name": "Minecraft",
+      "drawable": "ic_mcft",
+      "file": "app/src/main/res/drawable-nodpi/ic_mcft.png"
+    },
+    {
+      "name": "PUBG Mobile",
+      "drawable": "ic_pubg",
+      "file": "app/src/main/res/drawable-nodpi/ic_pubg.png"
+    },
+    {
+      "name": "Call of Duty Mobile",
+      "drawable": "ic_cod",
+      "file": "app/src/main/res/drawable-nodpi/ic_cod.png"
+    },
+    {
+      "name": "Free Fire",
+      "drawable": "ic_ff",
+      "file": "app/src/main/res/drawable-nodpi/ic_ff.png"
+    },
+    {
+      "name": "Mobile Legends",
+      "drawable": "ic_mlbb",
+      "file": "app/src/main/res/drawable-nodpi/ic_mlbb.png"
+    },
+    {
+      "name": "Clash of Clans",
+      "drawable": "ic_coc",
+      "file": "app/src/main/res/drawable-nodpi/ic_coc.png"
+    },
+    {
+      "name": "Clash Royale",
+      "drawable": "ic_crl",
+      "file": "app/src/main/res/drawable-nodpi/ic_crl.png"
+    },
+    {
+      "name": "Brawl Stars",
+      "drawable": "ic_bs",
+      "file": "app/src/main/res/drawable-nodpi/ic_bs.png"
+    },
+    {
+      "name": "Genshin Impact",
+      "drawable": "ic_gi",
+      "file": "app/src/main/res/drawable-nodpi/ic_gi.png"
+    },
+    {
+      "name": "Honkai Star Rail",
+      "drawable": "ic_hsr",
+      "file": "app/src/main/res/drawable-nodpi/ic_hsr.png"
+    },
+    {
+      "name": "Pokémon GO",
+      "drawable": "ic_pgo",
+      "file": "app/src/main/res/drawable-nodpi/ic_pgo.png"
+    },
+    {
+      "name": "Pokémon TCG Pocket",
+      "drawable": "ic_ptcg",
+      "file": "app/src/main/res/drawable-nodpi/ic_ptcg.png"
+    },
+    {
+      "name": "Among Us",
+      "drawable": "ic_amu",
+      "file": "app/src/main/res/drawable-nodpi/ic_amu.png"
+    },
+    {
+      "name": "Fortnite",
+      "drawable": "ic_fort",
+      "file": "app/src/main/res/drawable-nodpi/ic_fort.png"
+    },
+    {
+      "name": "Stumble Guys",
+      "drawable": "ic_sg",
+      "file": "app/src/main/res/drawable-nodpi/ic_sg.png"
+    },
+    {
+      "name": "Asphalt 9",
+      "drawable": "ic_as9",
+      "file": "app/src/main/res/drawable-nodpi/ic_as9.png"
+    },
+    {
+      "name": "EA SPORTS FC Mobile",
+      "drawable": "ic_fcm",
+      "file": "app/src/main/res/drawable-nodpi/ic_fcm.png"
+    },
+    {
+      "name": "eFootball",
+      "drawable": "ic_ef",
+      "file": "app/src/main/res/drawable-nodpi/ic_ef.png"
+    },
+    {
+      "name": "Chess.com",
+      "drawable": "ic_chess",
+      "file": "app/src/main/res/drawable-nodpi/ic_chess.png"
+    },
+    {
+      "name": "Lichess",
+      "drawable": "ic_lich",
+      "file": "app/src/main/res/drawable-nodpi/ic_lich.png"
+    },
+    {
+      "name": "Twitch Studio",
+      "drawable": "ic_tws",
+      "file": "app/src/main/res/drawable-nodpi/ic_tws.png"
+    },
+    {
+      "name": "Galaxy Store",
+      "drawable": "ic_gs",
+      "file": "app/src/main/res/drawable-nodpi/ic_gs.png"
+    },
+    {
+      "name": "SmartThings",
+      "drawable": "ic_st",
+      "file": "app/src/main/res/drawable-nodpi/ic_st.png"
+    },
+    {
+      "name": "Mi Home",
+      "drawable": "ic_mih",
+      "file": "app/src/main/res/drawable-nodpi/ic_mih.png"
+    },
+    {
+      "name": "Xiaomi Home",
+      "drawable": "ic_xih",
+      "file": "app/src/main/res/drawable-nodpi/ic_xih.png"
+    },
+    {
+      "name": "Zepp Life",
+      "drawable": "ic_zepp",
+      "file": "app/src/main/res/drawable-nodpi/ic_zepp.png"
+    },
+    {
+      "name": "Huawei Health",
+      "drawable": "ic_hh",
+      "file": "app/src/main/res/drawable-nodpi/ic_hh.png"
+    },
+    {
+      "name": "HONOR Health",
+      "drawable": "ic_hon",
+      "file": "app/src/main/res/drawable-nodpi/ic_hon.png"
+    },
+    {
+      "name": "Wear OS",
+      "drawable": "ic_wear",
+      "file": "app/src/main/res/drawable-nodpi/ic_wear.png"
+    },
+    {
+      "name": "Google Nest",
+      "drawable": "ic_nest",
+      "file": "app/src/main/res/drawable-nodpi/ic_nest.png"
+    },
+    {
+      "name": "Amazon Alexa",
+      "drawable": "ic_alexa",
+      "file": "app/src/main/res/drawable-nodpi/ic_alexa.png"
+    },
+    {
+      "name": "Tuya Smart",
+      "drawable": "ic_tuya",
+      "file": "app/src/main/res/drawable-nodpi/ic_tuya.png"
+    },
+    {
+      "name": "Home Assistant",
+      "drawable": "ic_ha",
+      "file": "app/src/main/res/drawable-nodpi/ic_ha.png"
+    },
+    {
+      "name": "Google Authenticator",
+      "drawable": "ic_ga",
+      "file": "app/src/main/res/drawable-nodpi/ic_ga.png"
+    },
+    {
+      "name": "Authy",
+      "drawable": "ic_authy",
+      "file": "app/src/main/res/drawable-nodpi/ic_authy.png"
+    },
+    {
+      "name": "Bitwarden",
+      "drawable": "ic_bw",
+      "file": "app/src/main/res/drawable-nodpi/ic_bw.png"
+    },
+    {
+      "name": "1Password",
+      "drawable": "ic_1p",
+      "file": "app/src/main/res/drawable-nodpi/ic_1p.png"
+    },
+    {
+      "name": "LastPass",
+      "drawable": "ic_lp",
+      "file": "app/src/main/res/drawable-nodpi/ic_lp.png"
+    },
+    {
+      "name": "NordVPN",
+      "drawable": "ic_nvpn",
+      "file": "app/src/main/res/drawable-nodpi/ic_nvpn.png"
+    },
+    {
+      "name": "Proton VPN",
+      "drawable": "ic_pvpn",
+      "file": "app/src/main/res/drawable-nodpi/ic_pvpn.png"
+    },
+    {
+      "name": "Avast",
+      "drawable": "ic_av",
+      "file": "app/src/main/res/drawable-nodpi/ic_av.png"
+    },
+    {
+      "name": "Malwarebytes",
+      "drawable": "ic_mb",
+      "file": "app/src/main/res/drawable-nodpi/ic_mb.png"
+    },
+    {
+      "name": "AnyDesk",
+      "drawable": "ic_ad",
+      "file": "app/src/main/res/drawable-nodpi/ic_ad.png"
+    },
+    {
+      "name": "TeamViewer",
+      "drawable": "ic_tvw",
+      "file": "app/src/main/res/drawable-nodpi/ic_tvw.png"
+    },
+    {
+      "name": "AirDroid",
+      "drawable": "ic_aird",
+      "file": "app/src/main/res/drawable-nodpi/ic_aird.png"
+    },
+    {
+      "name": "SHAREit",
+      "drawable": "ic_share",
+      "file": "app/src/main/res/drawable-nodpi/ic_share.png"
+    },
+    {
+      "name": "Nearby Share",
+      "drawable": "ic_near",
+      "file": "app/src/main/res/drawable-nodpi/ic_near.png"
+    },
+    {
+      "name": "Bluetooth",
+      "drawable": "ic_bt",
+      "file": "app/src/main/res/drawable-nodpi/ic_bt.png"
+    },
+    {
+      "name": "Wi-Fi",
+      "drawable": "ic_wifi",
+      "file": "app/src/main/res/drawable-nodpi/ic_wifi.png"
+    },
+    {
+      "name": "QR Scanner",
+      "drawable": "ic_qr",
+      "file": "app/src/main/res/drawable-nodpi/ic_qr.png"
+    },
+    {
+      "name": "RAR",
+      "drawable": "ic_rar",
+      "file": "app/src/main/res/drawable-nodpi/ic_rar.png"
+    },
+    {
+      "name": "ZArchiver",
+      "drawable": "ic_za",
+      "file": "app/src/main/res/drawable-nodpi/ic_za.png"
+    },
+    {
+      "name": "Termux",
+      "drawable": "ic_term",
+      "file": "app/src/main/res/drawable-nodpi/ic_term.png"
+    },
+    {
+      "name": "GitHub",
+      "drawable": "ic_git",
+      "file": "app/src/main/res/drawable-nodpi/ic_git.png"
+    },
+    {
+      "name": "GitLab",
+      "drawable": "ic_glab",
+      "file": "app/src/main/res/drawable-nodpi/ic_glab.png"
+    },
+    {
+      "name": "Stack Overflow",
+      "drawable": "ic_so",
+      "file": "app/src/main/res/drawable-nodpi/ic_so.png"
+    },
+    {
+      "name": "F-Droid",
+      "drawable": "ic_fd",
+      "file": "app/src/main/res/drawable-nodpi/ic_fd.png"
+    },
+    {
+      "name": "APKPure",
+      "drawable": "ic_apkp",
+      "file": "app/src/main/res/drawable-nodpi/ic_apkp.png"
+    },
+    {
+      "name": "Aptoide",
+      "drawable": "ic_apt",
+      "file": "app/src/main/res/drawable-nodpi/ic_apt.png"
+    },
+    {
+      "name": "Speedtest",
+      "drawable": "ic_speed",
+      "file": "app/src/main/res/drawable-nodpi/ic_speed.png"
+    },
+    {
+      "name": "Ookla",
+      "drawable": "ic_ook",
+      "file": "app/src/main/res/drawable-nodpi/ic_ook.png"
+    },
+    {
+      "name": "CPU-Z",
+      "drawable": "ic_cpuz",
+      "file": "app/src/main/res/drawable-nodpi/ic_cpuz.png"
+    },
+    {
+      "name": "Device Info",
+      "drawable": "ic_dev",
+      "file": "app/src/main/res/drawable-nodpi/ic_dev.png"
+    },
+    {
+      "name": "Files by Google",
+      "drawable": "ic_fbg",
+      "file": "app/src/main/res/drawable-nodpi/ic_fbg.png"
+    },
+    {
+      "name": "Solid Explorer",
+      "drawable": "ic_se",
+      "file": "app/src/main/res/drawable-nodpi/ic_se.png"
+    },
+    {
+      "name": "CX File Explorer",
+      "drawable": "ic_cx",
+      "file": "app/src/main/res/drawable-nodpi/ic_cx.png"
+    },
+    {
+      "name": "Mi Browser",
+      "drawable": "ic_mib",
+      "file": "app/src/main/res/drawable-nodpi/ic_mib.png"
+    },
+    {
+      "name": "Firefox",
+      "drawable": "ic_ffx",
+      "file": "app/src/main/res/drawable-nodpi/ic_ffx.png"
+    },
+    {
+      "name": "Brave",
+      "drawable": "ic_br",
+      "file": "app/src/main/res/drawable-nodpi/ic_br.png"
+    },
+    {
+      "name": "Opera",
+      "drawable": "ic_op",
+      "file": "app/src/main/res/drawable-nodpi/ic_op.png"
+    },
+    {
+      "name": "Opera Mini",
+      "drawable": "ic_opm",
+      "file": "app/src/main/res/drawable-nodpi/ic_opm.png"
+    },
+    {
+      "name": "DuckDuckGo",
+      "drawable": "ic_ddg",
+      "file": "app/src/main/res/drawable-nodpi/ic_ddg.png"
+    },
+    {
+      "name": "Tor Browser",
+      "drawable": "ic_tor",
+      "file": "app/src/main/res/drawable-nodpi/ic_tor.png"
+    },
+    {
+      "name": "Samsung Internet",
+      "drawable": "ic_si",
+      "file": "app/src/main/res/drawable-nodpi/ic_si.png"
+    }
+  ]
+}
